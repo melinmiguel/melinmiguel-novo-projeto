@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Registro</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="container">
+    <form id="registerForm">
+      <input type="text" id="nome" placeholder="Nome" required pattern="[A-Za-zÀ-ÿ\s]+" title="Digite apenas letras">
+      <input type="text" id="sobrenome" placeholder="Sobrenome" required pattern="[A-Za-zÀ-ÿ\s]+" title="Digite apenas letras">
+      <input type="text" id="usuario" placeholder="Nome de Usuário" required pattern="[A-Za-z0-9_]{4,}" title="Mínimo 4 caracteres (letras, números ou _)">
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="password" id="senha" placeholder="Senha" required minlength="6" title="A senha deve ter no mínimo 6 caracteres">
+      <input type="password" id="confirmSenha" placeholder="Confirmação de Senha" required>
+      
+      <label class="checkbox">
+        <input type="checkbox" id="termos"> Eu concordo com os <a href="#">Termos</a>
+      </label>
+      
+      <button type="submit" id="registrarBtn" disabled>REGISTRAR</button>
+    </form>
+  </div>
+
+  <div id="cardsContainer" class="cards-container"></div>
+
+  <script src="./script/script.js"></script>
+</body>
+</html>
